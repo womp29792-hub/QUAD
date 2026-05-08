@@ -1,0 +1,30 @@
+[
+  {
+    "action": "anchor",
+    "surface": "archive_contract",
+    "receipt_type": "archive_contract",
+    "executable": true,
+    "trust_boundary": "Infra accepted an archive contract anchor under its declared namespace and lifecycle."
+  },
+  {
+    "action": "retention",
+    "surface": "retention_proof",
+    "receipt_type": "proof_result",
+    "executable": true,
+    "trust_boundary": "Infra recorded a retention proof result for previously admitted work."
+  },
+  {
+    "action": "query",
+    "surface": "retrieval_session",
+    "receipt_type": "delivery_receipt",
+    "executable": true,
+    "trust_boundary": "Infra recorded byte delivery for a bounded retrieval session."
+  },
+  {
+    "action": "proof",
+    "surface": "availability_proof",
+    "receipt_type": "proof_result",
+    "executable": true,
+    "trust_boundary": "Infra recorded an availability proof result over supplied evidence."
+  }
+]

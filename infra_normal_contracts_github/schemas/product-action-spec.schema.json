@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uquad.org/schemas/infra/product-action-spec.schema.json",
+  "title": "Infra Product Action Spec",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["action", "surface", "receipt_type", "executable", "trust_boundary"],
+  "properties": {
+    "action": {
+      "type": "string",
+      "enum": ["anchor", "retention", "query", "proof"]
+    },
+    "surface": {
+      "type": "string"
+    },
+    "receipt_type": {
+      "type": "string"
+    },
+    "executable": {
+      "type": "boolean"
+    },
+    "trust_boundary": {
+      "type": "string"
+    }
+  }
+}

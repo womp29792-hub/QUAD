@@ -1,0 +1,18 @@
+{
+  "receipt_id": "receipt-001",
+  "writer_id": "writer-001",
+  "namespace_id": "writer.namespace",
+  "action": "query",
+  "subject_id": "retrieval-session-001",
+  "session_id": "retrieval-session-001",
+  "delivery_receipt_id": "delivery-001",
+  "state_root": "state-root-placeholder",
+  "worldview_id": "worldview-001",
+  "trust_boundary": "Infra recorded byte delivery for a bounded retrieval session.",
+  "limitations": [
+    "not source-fact verification",
+    "not permanent beyond declared retention terms",
+    "not uniqueness outside the admitted namespace",
+    "not permission to bypass downstream chain policy"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uquad.org/schemas/infra/payment-admission.schema.json",
+  "title": "Infra Payment Admission Reference",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "intent_id",
+    "writer_id",
+    "action",
+    "writer_economy_id",
+    "infra_settlement_denom",
+    "amount_micros",
+    "worldview_id",
+    "reason_tag"
+  ],
+  "properties": {
+    "intent_id": { "type": "string" },
+    "writer_id": { "type": "string" },
+    "action": { "type": "string", "enum": ["anchor", "retention", "query", "proof"] },
+    "writer_economy_id": { "type": "string" },
+    "infra_settlement_denom": { "type": "string" },
+    "amount_micros": { "type": "integer", "minimum": 1 },
+    "worldview_id": { "type": "string" },
+    "reason_tag": { "type": "string" }
+  }
+}

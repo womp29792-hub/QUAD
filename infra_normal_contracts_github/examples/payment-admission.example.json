@@ -1,0 +1,10 @@
+{
+  "intent_id": "intent-001",
+  "writer_id": "writer-001",
+  "action": "anchor",
+  "writer_economy_id": "external-writer",
+  "infra_settlement_denom": "ubight",
+  "amount_micros": 100,
+  "worldview_id": "worldview-001",
+  "reason_tag": "product_admission"
+}

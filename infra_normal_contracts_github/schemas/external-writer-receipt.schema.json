@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://uquad.org/schemas/infra/external-writer-receipt.schema.json",
+  "title": "Infra External Writer Receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "receipt_id",
+    "writer_id",
+    "namespace_id",
+    "action",
+    "subject_id",
+    "state_root",
+    "worldview_id",
+    "trust_boundary",
+    "limitations"
+  ],
+  "properties": {
+    "receipt_id": { "type": "string" },
+    "writer_id": { "type": "string" },
+    "namespace_id": { "type": "string" },
+    "action": { "type": "string", "enum": ["anchor", "retention", "query", "proof"] },
+    "subject_id": { "type": "string" },
+    "contract_id": { "type": "string" },
+    "session_id": { "type": "string" },
+    "delivery_receipt_id": { "type": "string" },
+    "proof_result_id": { "type": "string" },
+    "settlement_ref_id": { "type": "string" },
+    "audit_snapshot_id": { "type": "string" },
+    "state_root": { "type": "string" },
+    "worldview_id": { "type": "string" },
+    "trust_boundary": { "type": "string" },
+    "limitations": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    }
+  }
+}
